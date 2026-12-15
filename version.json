@@ -1,8 +1,8 @@
 {
-  "version": "10.9",
-  "versionName": "10.9",
-  "versionCode": 134,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.9.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.9.apk",
-  "notes": "修复装好打不开：回到能正常打开的稳定版底子，设置页新样子保留。"
+  "version": "11.0",
+  "versionName": "11.0",
+  "versionCode": 135,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.0.apk",
+  "notes": "按键音可以选：清脆叮、水滴、木鱼、铃声、柔和点击、泡泡、玻璃叮、木琴、叮咚、轻敲，点选试听保存；修复今日步数丢失变0，步数按天保存，覆盖安装和手机重启不丢。"
 }
