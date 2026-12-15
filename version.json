@@ -1,8 +1,8 @@
 {
-  "version": "11.3",
-  "versionName": "11.3",
-  "versionCode": 138,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.3.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.3.apk",
-  "notes": "货号、名称、规格、品牌、价格长按就能复制；单据、查价格、查客户、查货源、表格价、活动价都能长按复制，长按整件货复制整行信息，复制好有提示，不会误进官网或详情。仓库保留最新三个版本。"
+  "version": "11.4",
+  "versionName": "11.4",
+  "versionCode": 139,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.4.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.4.apk",
+  "notes": "主页增加网速显示和总用流量：网速定时自动刷新、点一下重新测速，测速只用很小流量；总用流量显示今日和本次打开用了多少。仓库保留最新三个版本。"
 }
