@@ -1,8 +1,8 @@
 {
-  "version": "11.1",
-  "versionName": "11.1",
-  "versionCode": 136,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.1.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.1.apk",
-  "notes": "修复点更新下载没反应：软件内下载显示进度，下载完直接弹安装；下载失败复制直达下载地址。仓库保留最新三个版本。"
+  "version": "11.2",
+  "versionName": "11.2",
+  "versionCode": 137,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.2.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.2.apk",
+  "notes": "修复11.1装上打不开：换回11.0能打开的底子。更新下载改页面内下载显示进度，下载完点打开安装，失败自动复制下载地址。步数不丢、10种按键音都在。仓库保留最新三个版本。"
 }
