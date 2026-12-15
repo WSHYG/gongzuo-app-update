@@ -1,8 +1,8 @@
 {
-  "version": "10.4",
-  "versionName": "10.4",
-  "versionCode": 129,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.4.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.4.apk",
-  "notes": "设置里加「隐私」：服务器和常用网站的网址、账号都在这里，密码自己填自己保存，只存手机不上传。网址点开就能进，账号点一下复制。"
+  "version": "10.5",
+  "versionName": "10.5",
+  "versionCode": 130,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.5.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.5.apk",
+  "notes": "整个软件操作更顺滑：点按有反馈、不误触，页面切换和列表滑动不卡，折叠弹窗顺滑。按钮图标文字大小不变。"
 }
