@@ -1,8 +1,8 @@
 {
-  "version": "11.2",
-  "versionName": "11.2",
-  "versionCode": 137,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.2.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.2.apk",
-  "notes": "修复11.1装上打不开：换回11.0能打开的底子。更新下载改页面内下载显示进度，下载完点打开安装，失败自动复制下载地址。步数不丢、10种按键音都在。仓库保留最新三个版本。"
+  "version": "11.3",
+  "versionName": "11.3",
+  "versionCode": 138,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.3.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.3.apk",
+  "notes": "货号、名称、规格、品牌、价格长按就能复制；单据、查价格、查客户、查货源、表格价、活动价都能长按复制，长按整件货复制整行信息，复制好有提示，不会误进官网或详情。仓库保留最新三个版本。"
 }
