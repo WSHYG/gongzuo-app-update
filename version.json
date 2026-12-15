@@ -1,8 +1,8 @@
 {
-  "version": "10.7",
-  "versionName": "10.7",
-  "versionCode": 132,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.7.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.7.apk",
-  "notes": "设置页换新样子：上面我的头像卡，下面两列小卡，图标加状态一眼看清，点小卡展开。"
+  "version": "10.8",
+  "versionName": "10.8",
+  "versionCode": 133,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.8.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.8.apk",
+  "notes": "修复上一版装好打不开：打开软件加兜底，加载不会卡住，设置页新样子保留。"
 }
