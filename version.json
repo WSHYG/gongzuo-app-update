@@ -1,8 +1,8 @@
 {
-  "version": "11.5",
-  "versionName": "11.5",
-  "versionCode": 140,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.5.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.5.apk",
-  "notes": "修复订货未到货提醒没提醒：打开软件就检查，今天9点、下午2点过了还没提醒的马上弹窗震动响铃；软件开着到点也提醒；设置里加测试提醒按钮。仓库保留最新三个版本。"
+  "version": "11.6",
+  "versionName": "11.6",
+  "versionCode": 141,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.6.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.6.apk",
+  "notes": "订货未到货提醒和备忘录一样：主页顶部滚动条滚动提醒，打开软件震动，点滚动条进发货提醒；内容写清谁哪天订的几件货还没到货，货物编号和名称都写上；去掉那个按钮，每天上午9点、下午2点弹窗提醒保留。仓库保留最新三个版本。"
 }
