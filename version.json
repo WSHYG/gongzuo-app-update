@@ -1,8 +1,8 @@
 {
-  "version": "10.5",
-  "versionName": "10.5",
-  "versionCode": 130,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.5.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.5.apk",
-  "notes": "整个软件操作更顺滑：点按有反馈、不误触，页面切换和列表滑动不卡，折叠弹窗顺滑。按钮图标文字大小不变。"
+  "version": "10.6",
+  "versionName": "10.6",
+  "versionCode": 131,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.6.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.6.apk",
+  "notes": "更新改成软件内下载：点更新显示下载进度，下载完直接弹安装，不再跳浏览器找不到文件。"
 }
