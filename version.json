@@ -1,8 +1,8 @@
 {
-  "version": "11.4",
-  "versionName": "11.4",
-  "versionCode": 139,
-  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.4.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.4.apk",
-  "notes": "主页增加网速显示和总用流量：网速定时自动刷新、点一下重新测速，测速只用很小流量；总用流量显示今日和本次打开用了多少。仓库保留最新三个版本。"
+  "version": "11.5",
+  "versionName": "11.5",
+  "versionCode": 140,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.5.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-11.5.apk",
+  "notes": "修复订货未到货提醒没提醒：打开软件就检查，今天9点、下午2点过了还没提醒的马上弹窗震动响铃；软件开着到点也提醒；设置里加测试提醒按钮。仓库保留最新三个版本。"
 }
