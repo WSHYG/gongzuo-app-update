@@ -1,0 +1,8 @@
+{
+  "version": "10.3",
+  "versionName": "10.3",
+  "versionCode": 128,
+  "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.3.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-10.3.apk",
+  "notes": "软件内自动更新接通：打开软件自动检查新版，有新版弹窗提醒，点确定下载覆盖安装，单据和设置不会丢。"
+}
