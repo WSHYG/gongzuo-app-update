@@ -1,1 +1,1 @@
-{"version": "17.4", "versionCode": 199, "versionName": "17.4", "apkUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-17.4.apk", "downloadUrl": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-17.4.apk", "notes": "保存单据不再乱提醒：只有同人、同日期、同金额、同货品明细完全一样才提醒，相似直接另存。仓库保留最新三个版本。", "releaseDate": "2026-12-18"}
+{"version": "17.5", "versionCode": 200, "url": "https://raw.githubusercontent.com/WSHYG/gongzuo-app-update/main/gongzuo-17.5.apk", "notes": "单位课题组个人货号金额五样全同才提醒重复"}
